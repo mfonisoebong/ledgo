@@ -1,0 +1,18 @@
+# Byte compiled
+__pycache__/
+
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env*
+
+# Database
+*.sqlite3
+
+# Image storage
+mediafiles/
+
+# Static files
+staticfiles/

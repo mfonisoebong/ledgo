@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+  <body
+    style="
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+        Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue',
+        sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 1.2rem;
+    "
+    bgcolor="#ffffff"
+  >
+    {% comment %}
+    <div style="padding-top: 1rem; padding-bottom: 1rem; text-align: center">
+      <img
+        src="https://api.inndoor.co/mediafiles/emails/inndoor-logo.png"
+        alt="logo"
+        style="width: 150px; height: auto; margin-bottom: 1rem"
+      />
+    </div>
+    <div>
+      <img
+        src="https://api.inndoor.co/mediafiles/emails/banner.jpg"
+        alt="banner"
+        style="
+          width: 100%;
+          object-fit: cover;
+          height: 195px;
+          border-radius: 15px;
+        "
+      />
+    </div>
+    {% endcomment %}
+    <div
+      style="
+        max-width: 600px;
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      "
+    >
+      <h2 style="color: #333">Hi {{ name }},</h2>
+      <p>
+        Your registration was successful — welcome aboard
+        <strong>Ledgo!</strong>
+      </p>
+      <p>
+        You're all set to start tracking income, logging expenses, sending
+        invoices, and managing client relationships — all from one smart, simple
+        app.
+      </p>
+      <p><strong>Here's what you can do next:</strong></p>
+      <ul>
+        <li>💼 Add your business details</li>
+        <li>💸 Start tracking income and expenses</li>
+        <li>🧾 Send your first professional invoice</li>
+        <li>🎉 Set nudges for birthdays and follow-ups</li>
+      </ul>
+      <p>
+        We're excited to be part of your growth journey. Let's make business
+        simpler, together.
+      </p>
+      <p>Need help getting started? Reply to this email anytime.</p>
+      {% comment %}
+      <p>
+        <a
+          href="{{ domain }}/login"
+          style="
+            background-color: #df6010;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+          "
+          >Login to Your Dashboard</a
+        >
+      </p>
+      <p>
+        Have questions? We're here to help:
+        <a
+          href="mailto:{{ support_email }}"
+          style="color: #df6010; text-decoration: none"
+        >
+          {{ support_email }}
+        </a>
+      </p>
+      {% endcomment %}
+      <br />
+      <p>Cheers,</p>
+      <p>The Ledgo Team</p>
+      {% comment %}
+      <p>
+        <a
+          href="https://inndoor.co"
+          style="color: #df6010; text-decoration: none"
+          >{{ domain }}</a
+        >
+      </p>
+      <p>
+        <a
+          href="mailto:{{ support_email }}"
+          style="color: #df6010; text-decoration: none"
+          >{{ support_email }}</a
+        >
+      </p>
+      <hr style="margin-top: 30px" />
+      <div>
+        <a
+          href="https://x.com/inndoorco/"
+          style="
+            display: inline-block;
+            text-decoration: none;
+            width: 30px;
+            height: 30px;
+            border: 2px solid #df6010;
+            border-radius: 50%;
+          "
+        >
+          <img
+            src="https://api.inndoor.co/mediafiles/emails/twitter.png"
+            alt="twitter"
+            style="width: 13px; height: 13px; margin: 8px"
+          />
+        </a>
+        <a
+          href="https://www.instagram.com/inndoorco/"
+          style="
+            display: inline-block;
+            text-decoration: none;
+            width: 30px;
+            height: 30px;
+            border: 2px solid #df6010;
+            border-radius: 50%;
+          "
+        >
+          <img
+            src="https://api.inndoor.co/mediafiles/emails/instagram.png"
+            alt="instagram"
+            style="width: 13px; height: 13px; margin: 8px"
+          />
+        </a>
+      </div>
+      {% endcomment %}
+      <br />
+      <br />
+      <div>
+        <small style="font-size: 12px"
+          >&copy; {{ current_year }} Ledgo® Global Inc. All right
+          reserved🏡.</small
+        >
+      </div>
+    </div>
+  </body>
+</html>

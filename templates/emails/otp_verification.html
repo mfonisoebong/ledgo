@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+  <body
+    style="
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+        Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue',
+        sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 1.2rem;
+    "
+    bgcolor="#ffffff"
+  >
+    {% comment %}
+    <div style="padding-top: 1rem; padding-bottom: 1rem; text-align: center">
+      <img
+        src="https://api.inndoor.co/mediafiles/emails/inndoor-logo.png"
+        alt="logo"
+        style="width: 150px; height: auto; margin-bottom: 1rem"
+      />
+    </div>
+    <div>
+      <img
+        src="https://api.inndoor.co/mediafiles/emails/banner.jpg"
+        alt="banner"
+        style="
+          width: 100%;
+          object-fit: cover;
+          height: 195px;
+          border-radius: 15px;
+        "
+      />
+    </div>
+    {% endcomment %}
+    <div
+      style="
+        max-width: 600px;
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      "
+    >
+      <h2>Hello {{ name }},</h2>
+      <p>Welcome to Ledgo — your all-in-one business companion!</p>
+      <p>
+        To complete your registration, please use the verification code below.
+      </p>
+      <p>This code is valid for 5 minutes.</p>
+      <h1 style="color: #df6010; font-size: 24px; font-weight: bold">
+        🔐 Your 6-digit Code: {{ otp }}
+      </h1>
+      <div style="height: 16px; line-height: 16px">&zwnj;</div>
+      <p>If you didn't request this, you can safely ignore this message.</p>
+      <br />
+      <p>Need help? Just reply to this email — we're here for you.</p>
+      <br />
+      <p>Warm regards,</p>
+      <p>The Ledgo Team</p>
+      {% comment %}
+      <p>
+        <a
+          href="https://inndoor.co"
+          style="color: #df6010; text-decoration: none"
+          >{{ domain }}</a
+        >
+      </p>
+      <p>
+        <a
+          href="mailto:{{ support_email }}"
+          style="color: #df6010; text-decoration: none"
+          >{{ support_email }}</a
+        >
+      </p>
+      <hr style="margin-top: 30px" />
+      <div>
+        <a
+          href="https://x.com/inndoorco"
+          style="
+            display: inline-block;
+            text-decoration: none;
+            width: 30px;
+            height: 30px;
+            border: 2px solid #df6010;
+            border-radius: 50%;
+          "
+        >
+          <img
+            src="https://api.inndoor.co/mediafiles/emails/twitter.png"
+            alt="twitter"
+            style="width: 13px; height: 13px; margin: 8px"
+          />
+        </a>
+        <a
+          href="https://www.instagram.com/inndoorco"
+          style="
+            display: inline-block;
+            text-decoration: none;
+            width: 30px;
+            height: 30px;
+            border: 2px solid #df6010;
+            border-radius: 50%;
+          "
+        >
+          <img
+            src="https://api.inndoor.co/mediafiles/emails/instagram.png"
+            alt="instagram"
+            style="width: 13px; height: 13px; margin: 8px"
+          />
+        </a>
+      </div>
+      {% endcomment %}
+      <br />
+      <br />
+      <div>
+        <small style="font-size: 12px"
+          >&copy; {{ current_year }} Ledgo® Global Inc. All right
+          reserved🏠.</small
+        >
+      </div>
+    </div>
+  </body>
+</html>
